@@ -12,7 +12,7 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
 * Bluetooth app control
 * PS2 handle control (optional)
 # Component List  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)
 [Component list video demo](https://www.youtube.com/watch?v=xoyr-iGFl1g)  
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/EJ0VnBGFYMWsqWjl4jwtk2kRiN8x.zKnNWAr8tzKIF8!/b/dDcBAAAAAAAA&bo=LgM3Ay4DNwMDCSw!&rf=viewer_4) 
 # Technical Specifications
@@ -23,7 +23,7 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
 * **Size:**	
 * **Weight:**
 # Introduction of each part
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)[Function video demo](https://www.youtube.com/watch?v=1qj2kNGm4S0)</br>
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)[Function video demo](https://www.youtube.com/watch?v=1qj2kNGm4S0)</br>
 * **Infrared emission tube:** emits infrared signals for obstacle detection, etc.
 * **Infrared receiving tube:** receiving infrared signal emitted by infrared transmitting tube
 * **Tracking sensor:** black and white sensor, used to identify black and white trolley tracks
@@ -35,8 +35,9 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
 * **Power socket:** power the robot car
 # Description of controller pin 
 * Motor drive circuit   
-  "D6" of Arduino UNO R3 -- "IN1" of L298N   
-  "D5" of Arduino UNO R3 -- "IN3" of L298N  
+  "D6" of Arduino UNO R3 -- "IN1" of L298N  
+  "D10" of Arduino UNO R3 -- "IN2" of L298N   
+  "D5" of Arduino UNO R3 -- "IN3" of L298N    
   "D9" of Arduino UNO R3 -- "IN4" of L298N   
 * Tracking circuit  
   "A0" of Arduino UNO R3 -- "OUT" of left tracking sensor   
@@ -53,10 +54,10 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
   "D12" of Arduino UNO R3 -- "OUT" of infrared receiver module  
 # Installation and use
 We provide detailed installation instructions and codes for each module.  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)[Assembly Video demo](https://www.youtube.com/watch?v=fuo3Ugoi9Cs)  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/NHoLEkdoVbQNv.hWGAojU3Kl5D.XkvQE*y0htqPZwhY!/b/dDYBAAAAAAAA&bo=GQAeABkAHgADCSw!&rf=viewer_4)[Download instruction manual](https://github.com/keywish/keywish-hummer-bot/blob/master/Hummer-Bot-instruction-manual.pdf)     
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/cR58nUxRxBz2ltxdk03R.nf2mcWDWC0I0PITgHCrnpE!/b/dFQBAAAAAAAA&bo=JgAqACYAKgADCSw!&rf=viewer_4)[Download Bluetooth APK](https://github.com/keywish/keywish-hummer-bot/blob/master/keywish-robot.apk)  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/aCqQfhE3g6wBsmF9CTmFavNOVAPZfwdb8EF*.pTjHIw!/b/dDcBAAAAAAAA&bo=HwAXAB8AFwADCSw!&rf=viewer_4)[Download summary information](https://github.com/keywish/keywish-hummer-bot.git)   
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)[Assembly Video demo](https://www.youtube.com/watch?v=fuo3Ugoi9Cs)  
+![](http://a3.qpic.cn/psb?/V12aIGgQ4GTykt/39PvxeveTQecpZ16n756gf1jvSKYIbPIQAIlhhArcG8!/m/dFIBAAAAAAAAnull&bo=DAAOAAwADgADCSw!&rf=photolist&t=5)[Download instruction manual](https://github.com/keywish/keywish-hummer-bot/raw/master/Hummer-Bot-instruction-manual.pdf)    
+![](http://a2.qpic.cn/psb?/V12aIGgQ4GTykt/SrjkuEEEzCTEyHNZT1fGhUhjcyZPXaU4Nsg3drS2pcw!/m/dDEBAAAAAAAAnull&bo=EQATABEAEwADCSw!&rf=photolist&t=5)[Download Bluetooth APK](https://github.com/keywish/keywish-hummer-bot/raw/master/keywish-robot.apk)  
+![](http://a1.qpic.cn/psb?/V12aIGgQ4GTykt/f1lunKmArWI9bH9Y7pcb5pyYSV*7Oyjbar4TQgSjQA8!/m/dDABAAAAAAAAnull&bo=DgAKAA4ACgADCSw!&rf=photolist&t=5)[Download summary information](https://github.com/keywish/keywish-hummer-bot.git)   
 The download method is shown below：  
 ![](https://github.com/keywish/keywish-hummer-bot/raw/master/Image.png)  
 # Buy Link
