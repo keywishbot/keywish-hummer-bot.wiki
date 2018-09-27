@@ -7,7 +7,6 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
 * 2 sets of infrared obstacle avoidance modules
 * ultrasonic obstacle avoidance with servo
 * 2-channel DC motor drive
-* 2 rechargeable lithium batteries:3000mZh/7.4v, longer battery life
 * Real-time battery power detection
 * Infrared remote control
 * Bluetooth app control
@@ -18,7 +17,7 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/EJ0VnBGFYMWsqWjl4jwtk2kRiN8x.zKnNWAr8tzKIF8!/b/dDcBAAAAAAAA&bo=LgM3Ay4DNwMDCSw!&rf=viewer_4) 
 # Technical Specifications
 * **Controller:** ATmega328
-* **Power supply:** 2 rechargeable lithium batteries:3000mZh/3.7v
+* **Power supply:** 2 rechargeable lithium batteries:3000mZh/7.4v
 * **Workinging voltage:** 7.2v--8.4v
 * **Drive mode:** Four-wheel drive (TT DC geared motor)
 * **Size:**	
