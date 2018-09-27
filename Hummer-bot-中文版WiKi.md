@@ -12,7 +12,7 @@
 * 支持蓝牙app控制
 * 支持PS2手柄控制（选配）
 # 元器件清单
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)
 [元器件清单视频演示在线播放](https://www.youtube.com/watch?v=xoyr-iGFl1g)  
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/PurMQo7m1VY7n00wBUl8sZph5epame3YyISiMPBjN4A!/b/dDMBAAAAAAAA&bo=MQM1AzEDNQMDCSw!&rf=viewer_4)
 # 技术规格
@@ -23,7 +23,7 @@
 * 尺寸：	
 * 重量：
 # 各部分功能介绍</br>
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)[功能演示视频在线播放](https://www.youtube.com/watch?v=1qj2kNGm4S0)</br>
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)[功能演示视频在线播放](https://www.youtube.com/watch?v=1qj2kNGm4S0)</br>
 * 红外发射管：发射红外信号，用于障碍物探测等
 * 红外接收管：接收红外发射管发射出的红外信号
 * 寻迹传感器: 黑白色传感器, 用来识别黑白色小车跑道
@@ -35,7 +35,8 @@
 * 电源插口：给整个小车供电
 # 控制器引脚说明
 * 电机驱动电路部分  
-  Arduino UNO R3的"D6"--L298N的"IN1"  
+  Arduino UNO R3的"D6"--L298N的"IN1"
+  Arduino UNO R3的"D10"--L298N的"IN2"   
   Arduino UNO R3的"D5"--L298N的"IN3"  
   Arduino UNO R3的"D9"--L298N的"IN4"  
 * 寻迹电路部分  
@@ -53,10 +54,10 @@
   Arduino UNO R3的"D12"--红外接收头的"OUT"  
 # 安装与使用
 我们提供了详细的安装说明，以及各个模块的例程代码。  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)[安装演示视频在线播放](https://www.youtube.com/watch?v=fuo3Ugoi9Cs)  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/NHoLEkdoVbQNv.hWGAojU3Kl5D.XkvQE*y0htqPZwhY!/b/dDYBAAAAAAAA&bo=GQAeABkAHgADCSw!&rf=viewer_4)[点击下载使用说明](https://github.com/keywish/keywish-hummer-bot/blob/master/Hummer-Bot-instruction-manual.pdf)     
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/cR58nUxRxBz2ltxdk03R.nf2mcWDWC0I0PITgHCrnpE!/b/dFQBAAAAAAAA&bo=JgAqACYAKgADCSw!&rf=viewer_4)[点击下载蓝牙APK](https://github.com/keywish/keywish-hummer-bot/blob/master/keywish-robot.apk)  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/aCqQfhE3g6wBsmF9CTmFavNOVAPZfwdb8EF*.pTjHIw!/b/dDcBAAAAAAAA&bo=HwAXAB8AFwADCSw!&rf=viewer_4)[点击下载汇总资料](https://github.com/keywish/keywish-hummer-bot.git)   
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)[安装演示视频在线播放](https://www.youtube.com/watch?v=fuo3Ugoi9Cs)  
+![](http://a3.qpic.cn/psb?/V12aIGgQ4GTykt/39PvxeveTQecpZ16n756gf1jvSKYIbPIQAIlhhArcG8!/m/dFIBAAAAAAAAnull&bo=DAAOAAwADgADCSw!&rf=photolist&t=5)[点击下载使用说明](https://github.com/keywish/keywish-hummer-bot/raw/master/Hummer-Bot-instruction-manual.pdf)     
+![](http://a2.qpic.cn/psb?/V12aIGgQ4GTykt/SrjkuEEEzCTEyHNZT1fGhUhjcyZPXaU4Nsg3drS2pcw!/m/dDEBAAAAAAAAnull&bo=EQATABEAEwADCSw!&rf=photolist&t=5)[点击下载蓝牙APK](https://github.com/keywish/keywish-hummer-bot/raw/master/keywish-robot.apk)  
+![](http://a1.qpic.cn/psb?/V12aIGgQ4GTykt/f1lunKmArWI9bH9Y7pcb5pyYSV*7Oyjbar4TQgSjQA8!/m/dDABAAAAAAAAnull&bo=DgAKAA4ACgADCSw!&rf=photolist&t=5)[点击下载汇总资料](https://github.com/keywish/keywish-hummer-bot.git)   
 下载方法如下图所示：  
 ![](https://github.com/keywish/keywish-hummer-bot/raw/master/Image.png)  
 # 购买链接
