@@ -1,0 +1,68 @@
+# Hummer-bot
+![hummer-bot.png](https://github.com/keywish/keywish-hummer-bot/raw/master/hummer-bot.png)
+# 产品简介
+“Hummer-Bot”是以Arduino UNO R3 作为核心控制器，L298N作为电机驱动的一款多功能小车。你可以自由搭载舵机、超声波、红外避障、红外寻迹等各类传感器模块。它具有自动寻迹、自动避障等功能，并且支持蓝牙、红外、PS2（选配）多种遥控方式。我们将会提供光盘，里面包括了各类教程以及程序代码，进一步引导您学习智能机器人的相关知识。这款套件是电子爱好者、创客家、Arduino发烧友的不二选择。
+# 特点
+* 三路红外黑线循迹模块
+* 2组红外避障模块
+* 1个舵机转向的超声波避障
+* 2路直流电机驱动
+* 支持电池电量实时检测
+* 支持红外遥控器控制
+* 支持蓝牙app控制
+* 支持PS2手柄控制（选配）
+# 元器件清单
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)
+[元器件清单视频演示在线播放](https://www.youtube.com/watch?v=xoyr-iGFl1g)  
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/PurMQo7m1VY7n00wBUl8sZph5epame3YyISiMPBjN4A!/b/dDMBAAAAAAAA&bo=MQM1AzEDNQMDCSw!&rf=viewer_4)
+# 技术规格
+* 控制器：ATmega328
+* 供电方式：2节3000mZh,3.7v可充电锂电池
+* 工作电压：7.2v--8.4V
+* 驱动方式：四轮驱动（TT直流减速电机）
+* 尺寸：	
+* 重量：
+# 各部分功能介绍</br>
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)[功能演示视频在线播放](https://www.youtube.com/watch?v=1qj2kNGm4S0)</br>
+* 红外发射管：发射红外信号，用于障碍物探测等
+* 红外接收管：接收红外发射管发射出的红外信号
+* 寻迹传感器: 黑白色传感器, 用来识别黑白色小车跑道
+* 超声波模块：发射超声波用于探测距离和避障
+* 蓝牙模块：用于和手机APP通讯遥控小车
+* 舵机：可以旋转180°和超声波模块进行结合，用于多方位测距和避障
+* 电机：通过控制电机的不同动作，使小车前进后退或转弯
+* 电池盒开关：开关小车电源
+* 电源插口：给整个小车供电
+# 控制器引脚说明
+* 电机驱动电路部分  
+  Arduino UNO R3的"D6"--L298N的"IN1"  
+  Arduino UNO R3的"D5"--L298N的"IN3"  
+  Arduino UNO R3的"D9"--L298N的"IN4"  
+* 寻迹电路部分  
+  Arduino UNO R3的"A0"--左边的寻迹传感器的"OUT"  
+  Arduino UNO R3的"A1"--中间的寻迹传感器的"OUT"  
+  Arduino UNO R3的"A2"--右边的寻迹传感器的"OUT"  
+* 红外避障电路部分  
+  Arduino UNO R3的"A3"--左边的红外避障传感器的"OUT"  
+  Arduino UNO R3的"A4"--右边的红外避障传感器的"OUT"  
+* 带舵机的超声避障电路部分  
+  Arduino UNO R3的"D13"--舵机的信号线  
+  Arduino UNO R3的"D2"--超声波传感器的"Trig"  
+  Arduino UNO R3的"D3"--超声波传感器的"Echo"  
+* 红外遥控电路部分  
+  Arduino UNO R3的"D12"--红外接收头的"OUT"  
+# 安装与使用
+我们提供了详细的安装说明，以及各个模块的例程代码。  
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/I6HYC1dAtXnFlx3FzkHng1DSsu.Rmi9qCVYJQJ8u*5w!/b/dC8BAAAAAAAA&bo=HgAeAB4AHgADCSw!&rf=viewer_4)[安装演示视频在线播放](https://www.youtube.com/watch?v=fuo3Ugoi9Cs)  
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/NHoLEkdoVbQNv.hWGAojU3Kl5D.XkvQE*y0htqPZwhY!/b/dDYBAAAAAAAA&bo=GQAeABkAHgADCSw!&rf=viewer_4)[点击下载使用说明](https://github.com/keywish/keywish-hummer-bot/blob/master/Hummer-Bot-instruction-manual.pdf)     
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/cR58nUxRxBz2ltxdk03R.nf2mcWDWC0I0PITgHCrnpE!/b/dFQBAAAAAAAA&bo=JgAqACYAKgADCSw!&rf=viewer_4)[点击下载蓝牙APK](https://github.com/keywish/keywish-hummer-bot/blob/master/keywish-robot.apk)  
+![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/aCqQfhE3g6wBsmF9CTmFavNOVAPZfwdb8EF*.pTjHIw!/b/dDcBAAAAAAAA&bo=HwAXAB8AFwADCSw!&rf=viewer_4)[点击下载汇总资料](https://github.com/keywish/keywish-hummer-bot.git)   
+下载方法如下图所示：  
+![](https://github.com/keywish/keywish-hummer-bot/raw/master/Image.png)  
+# 购买链接
+[亚马逊平台购买](https://www.amazon.com/dp/B078WM15DK)  
+[速卖通平台购买](https://www.aliexpress.com/item/Keywish-Smart-Car-Hummer-Bot-Controlled-By-App-For-Arduino-UNO-R3-Starter-Kit-With-Tutorial/32848379748.html?spm=2114.search0104.3.34.2e254236y5p1lx&ws_ab_test=searchweb0_0,searchweb201602_1_10152_10151_10065_10344_10068_10342_10325_10343_10546_10340_10548_10341_10084_10083_10618_10307_5711211_10313_10059_10534_100031_10103_10627_10626_10624_10623_10622_5722411_10621_10620_10811_5711311,searchweb201603_25,ppcSwitch_5&algo_expid=8cb714ad-b661-4c80-ad0b-0adf5bde678e-5&algo_pvid=8cb714ad-b661-4c80-ad0b-0adf5bde678e&priceBeautifyAB=0"悬停显示")
+
+# 联系我们
+  技术支持邮箱：ken@keywish-robot.com   
+  销售人员邮箱：cici@keywish-robot.com  
