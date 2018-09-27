@@ -17,7 +17,7 @@
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/PurMQo7m1VY7n00wBUl8sZph5epame3YyISiMPBjN4A!/b/dDMBAAAAAAAA&bo=MQM1AzEDNQMDCSw!&rf=viewer_4)
 # 技术规格
 * 控制器：ATmega328
-* 供电方式：2节3000mZh,3.7v可充电锂电池
+* 供电方式：2节3000mZh,7.4v可充电锂电池
 * 工作电压：7.2v--8.4V
 * 驱动方式：四轮驱动（TT直流减速电机）
 * 尺寸：	
