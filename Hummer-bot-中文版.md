@@ -19,11 +19,10 @@
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/PurMQo7m1VY7n00wBUl8sZph5epame3YyISiMPBjN4A!/b/dDMBAAAAAAAA&bo=MQM1AzEDNQMDCSw!&rf=viewer_4)
 # 技术规格
 * 控制器：ATmega328
-* 供电方式：2节3000mZh,7.4v可充电锂电池
+* 供电方式：2节1800mAh,7.4v可充电锂电池
 * 工作电压：7.2v--8.4V
 * 驱动方式：四轮驱动（TT直流减速电机）
-* 尺寸：	
-* 重量：
+
 # 各部分功能介绍</br>
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)[功能演示视频在线播放](https://www.youtube.com/watch?v=1qj2kNGm4S0)</br>
 * 红外发射管：发射红外信号，用于障碍物探测等
