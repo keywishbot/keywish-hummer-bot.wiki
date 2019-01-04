@@ -14,7 +14,6 @@ Hummer-Bot is a multi-function car, it is based on the Arduino UNO R3 and the L2
 # Component List  
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)
 [Component list video demo](https://www.youtube.com/watch?v=xoyr-iGFl1g)  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/EJ0VnBGFYMWsqWjl4jwtk2kRiN8x.zKnNWAr8tzKIF8!/b/dDcBAAAAAAAA&bo=LgM3Ay4DNwMDCSw!&rf=viewer_4) 
 # Technical Specifications
 * **Controller:** ATmega328
 * **Power supply:** 2 rechargeable lithium batteries:3000mZh/7.4v
