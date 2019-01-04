@@ -16,7 +16,6 @@
 # 元器件清单
 ![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/xvUMsJJtot6yj5P1DXTxY6jDoDqVZvqkQoEgKcwfZqk!/b/dFIBAAAAAAAA&bo=EAAQABAAEAADCSw!&rf=viewer_4)
 [元器件清单视频演示在线播放](https://www.youtube.com/watch?v=xoyr-iGFl1g)  
-![](http://m.qpic.cn/psb?/V12aIGgQ4GTykt/PurMQo7m1VY7n00wBUl8sZph5epame3YyISiMPBjN4A!/b/dDMBAAAAAAAA&bo=MQM1AzEDNQMDCSw!&rf=viewer_4)
 # 技术规格
 * 控制器：ATmega328
 * 供电方式：2节1800mAh,7.4v可充电锂电池
